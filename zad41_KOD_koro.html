@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korotkov Z41_KOD</title>
+    <script>
+        function okno_zamknij()
+            {
+                window.close()
+            }
+    </script>
+</head>
+<body>
+    <textarea cols="115" rows="27">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korotkov Z39_JS</title>
+</head>
+<body>
+    <h1 style="color:green;">Menu</h1><br><br>
+    <h2 style="color:red;">1-CZERWONY</h2>
+    <h2 style="color:blue;">2-NIEBIESKI</h2>
+    <input type="button" name="nazwisko_ucznia" value="Oblicz" onclick="fun_kor()" />
+    <script>
+        function fun_kor() {
+            var x_kor = prompt("Podaj kolor", "");
+            if(x_kor == 1 || x_kor.toLowerCase() == "czerwony") {
+                document.write('<h1 style="color:red;">wczytałeś kolor czerwony</h1><br />');
+            } else if(x_kor == 2 || x_kor.toLowerCase() == "niebieski") {
+                document.write('<h6 style="color:blue;">wczytałeś kolor niebieski</h6><br />');
+            }
+        }
+</script>
+
+</body>
+</html>
+<!-- Korotkov Z39_JS -->
+    </textarea>
+    <input type="button" value="zamknij okno" onclick="okno_zamknij()"/>
+</body>
+</html>
+<!-- Korotkov Z41_KOD -->

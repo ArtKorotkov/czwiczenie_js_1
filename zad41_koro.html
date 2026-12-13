@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <title>Zadanie JavaScript</title>
+    <meta charset="utf-8">
+    <style>
+        h1 { text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <h1>Proste działania</h1>
+    <h2>Korotkov 2P</h2>
+    <label for="a">Podaj pierwszą liczbę:</label> <input type="number" id="a">
+    <br><br>
+    <label for="b">Podaj drugą liczbę:</label> <input type="number" id="b">
+    <br><br>
+    <input type="button" value="DODAWANIE" onclick="suma()">
+    <input type="button" value="ODEJMOWANIE" onclick="roznica()">
+    <input type="button" value="MNOŻENIE" onclick="iloczyn()">
+    <input type="button" value="DZIELENIE" onclick="iloraz()">
+    <input type="button" value="TEORIA-Korotkov" onclick="teoria()">
+    <div id="wynik" style="margin-top:20px;"></div>
+    <script>
+        function suma()
+        {
+            var a = document.getElementById("a").value;
+            var b = document.getElementById("b").value;
+            if (a == "" || b == "")
+            {
+                document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+            } else{
+                a = parseFloat(a);
+                b = parseFloat(b);
+                var suma_kor = a + b;
+                document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + suma_kor.toFixed(2);
+            }
+//alert(a);
+//console.log(a);
+        }
+        function roznica()
+        {
+            var a = document.getElementById("a").value;
+            var b = document.getElementById("b").value;
+            if (a == "" || b == "")
+            {
+                document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+            } else{
+                a = parseFloat(a);
+                b = parseFloat(b);
+                var roznica_kor = a - b;
+                document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + roznica_kor.toFixed(2);
+            }
+        }
+        function iloczyn()
+        {
+            var a = document.getElementById("a").value;
+            var b = document.getElementById("b").value;
+            if (a == "" || b == "")
+            {
+                document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+            } else{
+                a = parseFloat(a);
+                b = parseFloat(b);
+                var iloczyn_kor = a * b;
+                document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + iloczyn_kor.toFixed(2);
+            }
+        }
+        function iloraz()
+        {
+            var a = document.getElementById("a").value;
+            var b = document.getElementById("b").value;
+            if (a == "" || b == "")
+            {
+                document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+            } else{
+                a = parseFloat(a);
+                b = parseFloat(b);
+            
+                if (b == 0)
+                {
+                    document.getElementById("wynik").innerHTML = "Nie wolno dzielić przez zero.";
+                }else{
+                    var iloraz_kor = a / b;
+                    document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + iloraz_kor.toFixed(2);
+                }
+            }
+        }
+        function teoria()
+        {
+            document.write("<font color=green size=4>pierwsza linia teorii</font> <br> <font color=red size=4>&lt;label for=&quot;a&quot;&gt;Podaj pierwszą liczbę:&lt;/label&gt;&lt;input type=&quot;number&quot; id=&quot;a&quot;&gt;</font><br>");
+            document.write("<font color=green size=4>wytłumaczenia</font> <br> <font color=red size=4>wykonanie numerycznego pola formularza z opisem 'Podajpierwszą liczbę:' a nazwa pola to 'a' </font> <br>");
+        
+            document.write("<font color=green size=4>druga linia teorii</font> <br> <font color=red size=4>&ltinput type=&quot;button&quot; value=&quot;DODAWANIE&quot; onclick=&quot;suma()&quot;&gt;</font><br>");
+            document.write("<font color=green size=4>wytłumaczenia</font> <br> <font color=red size=4>Wykonanie przycisku o nazwie DODAWANIE i z takim samym napisem, kliknięcie myszką uruchamia funkcję suma().</font> <br>");
+        
+            document.write("<font color=green size=4>trzecia linia teorii</font> <br> <font color=red size=4>var a = document.getElementById(&quot;a&quot;).value;</font><br>");
+            document.write("<font color=green size=4>wytłumaczenia</font> <br> <font color=red size=4>wpisanie do zmiennej &quot;a&quot; wartości z elementu o Id &quot;a&quot; (zbieżnośd nazw)</font> <br>");
+        
+            document.write("<font color=green size=4>czwarta linia teorii</font> <br> <font color=red size=4>if( a == &quot;&quot; || b == &quot;&quot; )</font><br>");
+            document.write("<font color=green size=4>wytłumaczenia</font> <br> <font color=red size=4>sprawdzenie czy pola &quot;a&quot; lub &quot;b&quot; są puste.</font> <br>");
+        
+            document.write("<font color=green size=4>piąta linia teorii</font> <br> <font color=red size=4>document.getElementById(&quot;wynik&quot;).innerHTML = &quot;Wynik działania wynosi: &quot; + suma;</font><br>");
+            document.write("<font color=green size=4>wytłumaczenia</font> <br> <font color=red size=4>pobranie wartości Id o nazwie &quot;wynik&quot; i wyprowadzenie w oknie przeglądarki tekstu &quot;Wynik działania wynosi: &quot; oraz wartości zmiennej suma;</font> <br>");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korotkov Z38_e3_KOD</title>
+    <script>
+        function okno_zamknij()
+            {
+                window.close()
+            }
+    </script>
+</head>
+<body>
+    <textarea cols="140" rows="37">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korotkov Z38</title>
+    <style>
+        #demo_korotkov {
+            color: red;
+            font-size: 40px;
+        }
+    </style>
+</head>
+<html>
+<body>
+    <div style="font-size: 1cm; color: red; text-align: center;">Korotkov</div><br>
+    <div style="font-size: 12mm; color: green;"> Pojęcie rozdzielczość ekranu/monitora oznacza liczbę pikseli wyświetlanych na ekranie w 
+        poziomie i w pionie, zapisywaną zwykle jako dwie wartości.</div><br>
+    <div style="font-size: 50px; color: blue;"> Pojęcie szerokość/wysokość ekranu przeglądarki w pikselach oznacza wymiary widocznego 
+        obszaru okna przeglądarki, w którym wyświetlana jest strona internetowa. </div><br>
+    <p id="demo_korotkov"></p>
+    <script>
+        var w = window.innerWidth;
+        var h = window.innerHeight;
+        var x = document.getElementById("demo_korotkov");
+        x.innerHTML = "szerokość przeglądarki: " + w + ", wysokość: " + h + ".";
+    </script>
+    <script>
+        document.write("<font color=silver size=9>Twoja rozdzielczość ekranu to:</font>");
+        document.write("<font color=silver size=9>"+screen.width+"</font>");
+        document.write("<font color=silver size=9> na </font>");
+        document.write("<font color=silver size=9>"+screen.height+"</font>");
+    </script>
+</body>
+</html>
+<!-- Korotkov Z38_JS -->
+    </textarea>
+    <input type="button" value="zamknij okno" onclick="okno_zamknij()"/>
+</body>
+</html>
+<!-- Korotkov Z38_e3_KOD -->

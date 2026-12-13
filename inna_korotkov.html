@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korotkov Z38 - inna rozdzielczość</title>
+</head>
+<body>
+    <div style="font-size: 1cm; color: red; text-align: center;">Korotkov</div><br>
+    <h2 style="text-align: center;">Twoja rozdzielczość ekranu jest inna niż 800x600 lub 1024x768</h2>
+    <p style="text-align: center; font-size: 20px;">Wykryto rozdzielczość: <strong id="rozdzielczosc"></strong> pikseli.</p>
+    <script>
+        document.getElementById("rozdzielczosc").innerHTML = screen.width + " × " + screen.height;
+    </script>
+</body>
+</html>
+<!-- Korotkov Z38_e4_inna -->
